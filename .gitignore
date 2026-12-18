@@ -1,0 +1,33 @@
+# Local configuration and secrets
+linuxios.toml
+.env
+.env.*
+secrets.h
+*.p12
+*.mobileprovision
+*.key
+*.pem
+
+# Build output
+build/
+Payload/
+*.ipa
+*.app/
+*.dSYM/
+DerivedData/
+
+# Downloaded toolchain and SDK (run scripts/setup-toolchain.sh)
+/toolchain/
+/sdks/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS files
+.DS_Store
+*.swp
+.idea/
+.vscode/

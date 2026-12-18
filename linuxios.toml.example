@@ -1,0 +1,24 @@
+[build]
+# Leave sdk and clang empty to use the toolchain installed by
+# scripts/setup-toolchain.sh. Override them for a custom SDK/toolchain.
+# sdk = "sdks/theos-sdks/iPhoneOS10.3.sdk"
+# clang = "toolchain/linux/iphone/bin/clang"
+target = "arm64-apple-ios10.0"
+minimum_ios = "10.0"
+# Optional overrides. By default app_name is the project directory name and
+# bundle_id is dev.example.<lowercase app_name>.
+# app_name = "HelloPad"
+# bundle_id = "dev.example.hellopad"
+# Optional: explicit source list. Defaults to all .m/.mm files in project root.
+# sources = ["main.m", "AppDelegate.m"]
+# Optional: extra files or directories to copy into the .app bundle.
+# The directories www, models, and assets are copied automatically.
+# resources = ["data/config.json"]
+# Add extra linker flags if your linker requires them, e.g.:
+# linker_flags = ["-fuse-ld=lld"]
+
+[device]
+host = "ipad.local"
+user = "root"
+installer = "ipainstaller"
+remote_ipa = "/var/mobile/linuxiosbuilder.ipa"
