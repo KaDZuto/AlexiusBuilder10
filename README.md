@@ -141,6 +141,7 @@ AlexiusBuilder10/
 │   ├── SDK_AND_TOOLCHAINS.md
 │   ├── APP_SCOPE_AND_DEVICE_SAFETY.md
 │   └── ROADMAP.md
+├── task.md                     # project tasks (iCraft10, Minecraft, Android backend)
 └── LICENSE                     # GPL-3.0
 ```
 

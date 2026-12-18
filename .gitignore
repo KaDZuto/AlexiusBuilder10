@@ -7,11 +7,17 @@ secrets.h
 *.mobileprovision
 *.key
 *.pem
+*.keystore
+*.jks
+keystore.properties
 
 # Build output
 build/
 Payload/
 *.ipa
+*.apk
+*.aab
+*.obb
 *.app/
 *.dSYM/
 DerivedData/
