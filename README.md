@@ -142,7 +142,7 @@ AlexiusBuilder10/
 │   ├── APP_SCOPE_AND_DEVICE_SAFETY.md
 │   └── ROADMAP.md
 ├── task.md                     # project tasks (iCraft10, Minecraft, Android backend)
-└── LICENSE                     # GPL-3.0
+└── LICENSE                     # MITNC-1.0
 ```
 
 ## Current limitations
@@ -158,4 +158,4 @@ AlexiusBuilder10/
 
 ## License
 
-GPL-3.0. See [LICENSE](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
